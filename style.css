@@ -1,0 +1,166 @@
+@font-face {
+    font-family: 'Lohit Bengali Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Lohit Bengali Regular'),
+         url('./fonts/Lohit-Bengali.woff') format('woff');
+  }
+
+  .londrina-shadow-regular {
+    font-family: "Londrina Shadow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .londrina-solid-regular {
+    font-family: "Londrina Solid", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+
+html {
+    color: #FFF6D3;
+}
+
+body{
+    background-color: #517657;
+    font-family: 'Lohit Bengali Regular', sans-serif;
+}
+
+.main-back{
+    height: 750px;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* keeps left and right apart */
+  align-items: center;            /* aligns vertically */
+  padding: 20px 60px;
+}
+
+/* Left side */
+ul.left-side {
+  display: flex;
+  align-items: center;
+}
+
+/* Right side */
+ul.right-side {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Links */
+.nav-link,
+.nav-link-left {
+  font-size: 25px;
+  color: #FFF6D3;
+  text-decoration: none;
+}
+
+/* Button */
+.contact-btn {
+  overflow: hidden;
+  border-radius: 25px;
+  background-color: #FFF6D3;
+  height: 40px;
+  width: 100px;
+  border: solid #FFF6D3 1px;
+  cursor: pointer;
+  color: #517657;
+  font-weight: 600;
+}
+
+.contact-btn:hover {
+  background-color: #FFA455;
+  color: white;
+}
+
+  .background-main {
+    z-index: 0;
+  }
+
+   .main-heading {
+    font-size: 150px;
+    color: #FFF6D3;
+    font-family: "Londrina Solid";
+  }
+
+  .multiple {
+    font-size: 140px;
+    color: #FFA455;
+    padding: 20px 100px 200px 600px;
+    font-family: "Londrina Shadow";
+  }
+
+  .me-coding{
+    display: flex;
+    
+  }
+
+  .main-back{
+    position: relative;
+    
+  }
+
+  .main-heading {
+    position: relative;
+    z-index: 6;
+  }
+
+   .multiple {
+    position: absolute;
+    z-index: 0;
+  }
+  .main-back img{
+    position: relative;
+    top: 170px;
+    left: 160px;
+    z-index: 1;
+    height: 550px;
+  }
+
+  /*
+  .col-change {
+    background-color: #3B563F;
+    position: relative;
+    top: 80%;
+    width: 100%;
+    height: 280px;
+    z-index: 0;
+  }*/
+
+  .About-me{
+    background-color: #FFF6D3;
+    min-height: 900px;
+    color: #517657;
+    display: block;
+    padding: 300px 100px 0px 800px;
+    
+  }
+
+  .intro{
+    padding:  ;
+  }
+  .Projects{
+    background-color: #517657;
+    color: #FFF6D3  ;
+    width: 100%;
+    height: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
